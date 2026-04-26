@@ -1,0 +1,2 @@
+# MINE-2.0
+SO OS CURI 
